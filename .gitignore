@@ -4,3 +4,10 @@ venv
 chroma_db
 __pycache__
 chroma_db/
+*chroma_db
+
+# ChromaDB
+chroma_db/
+**/chroma_db/
+
+main.ipynb
